@@ -8,4 +8,4 @@ Prerequisites: [Tutorial 2: Your first in-VR overlay](../wiki/Tutorial-2:-Your-f
 
 This tutorial is still under construction. You can take a peek at the preliminary code in this branch: [examples/controller-input](../tree/examples/controller-input)
 
-Next tutorial: [Tutorial 4: Capturing a desktop window in your overlay](wiki/Tutorial-4:-Capturing-a-desktop-window-in-your-overlay).
+Next tutorial: [Tutorial 4: Capturing a desktop window in your overlay](../wiki/Tutorial-4:-Capturing-a-desktop-window-in-your-overlay).
