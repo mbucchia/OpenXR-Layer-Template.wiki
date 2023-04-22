@@ -49,3 +49,5 @@ Advanced Tutorial 6: Drawing in 3D on top of the application
 Advanced Tutorial 7: Altering the tracking data and inputs from the platform
 
 Advanced Tutorial 8: Implementing an OpenXR extension
+
+HELP WANTED: Tutorial on using ImGUI (or similar D3D-compatible framework) to make a beautiful overlay with the framework!
