@@ -296,6 +296,8 @@ Tip: writing the calls to `TraceLoggingWrite()` in each function implemented by 
 
 You can now experiment with the code presented in this tutorial, by hooking into other OpenXR API functions and either logging them or altering their behavior.
 
+The code snippets presented above are shortened for the sake of the tutorial. Review the full code change in the [examples/ipd-override](../tree/examples/ipd-override) branch and take a look at some of the smaller details not presented in depth: additional error-checking code, tracing calls for debugging, etc.
+
 If you have any feedback on this tutorial or the example code, please file [an issue](../issues).
 
 Thank you.
