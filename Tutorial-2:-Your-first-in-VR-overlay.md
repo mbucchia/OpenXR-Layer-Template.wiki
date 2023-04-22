@@ -1,6 +1,6 @@
 # Objectives
 
-In this tutorial, we will learn how to create a simple overlay display - drawn with Direct3D 11 - that can be shown in any OpenXR application using Direct3D 11, Direct3D 12 or Vulkan.
+In this tutorial, we will learn how to create a simple overlay display - drawn with Direct3D 11 - that can be shown in any OpenXR application using Direct3D 11, Direct3D 12 or (soon) Vulkan.
 
 Prerequisites: [Tutorial 1: Your first OpenXR API layer](../wiki/Tutorial-1:-Your-first-OpenXR-API-layer).
 
