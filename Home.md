@@ -30,7 +30,7 @@ The API layer template aims at compatibility with all applications and devices, 
 
 Testing involved the following applications: Bonelab, Digital Combat Simulator, Hubris, iRacing, Microsoft Flight Simulator 2020 and War Thunder.
 
-Found a bug? Please file [an issue](../issue).
+Found a bug? Please file [an issue](../issues).
 
 # Tutorials
 
