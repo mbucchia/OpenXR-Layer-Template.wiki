@@ -2,7 +2,7 @@
 
 In this tutorial, we will learn the very basics of the OpenXR API layer template and create a very simple API layer that modifies the Inter-Pupillary Distance (IPD) reported by the OpenXR runtime to apply a "World Scale" effect. We will also show the basics of API layers loading in order to understand how to ship our API layer to the users.
 
-The code for this tutorial can be found in the branch: [examples/ipd-override](tree/examples/ipd-override)
+The code for this tutorial can be found in the branch: [examples/ipd-override](../tree/examples/ipd-override)
 
 # Getting to know the template code
 
