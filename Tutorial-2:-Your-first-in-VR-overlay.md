@@ -6,6 +6,12 @@ Prerequisites: [Tutorial 1: Your first OpenXR API layer](../wiki/Tutorial-1:-You
 
 The code for this tutorial can be found in the branch: [examples/overlay-basic-d3d11](../tree/examples/overlay-basic-d3d11)
 
+What it will look like:
+
+<img width="761" alt="image" src="https://user-images.githubusercontent.com/69611560/235373528-1cc20e17-cfe7-44fe-a585-a7db356d4cbf.png">
+
+This is very basic... but it is your first overlay! In the next tutorials, we will learn how to add interactions and how to import windows such as WinForms.
+
 # Before we start
 
 ## Overlays in OpenXR
