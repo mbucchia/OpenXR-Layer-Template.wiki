@@ -22,7 +22,7 @@ The API layer template aims at compatibility with all applications and devices, 
 | Varjo OpenXR runtime | Yes | Yes |
 | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) OpenXR runtime | Yes | Yes |
 | SteamVR OpenXR runtime | Yes | Yes |
-| HTC Vive Cosmos/Focus OpenXR runtime | Yes | Coming soon |
+| HTC Vive Cosmos/Focus OpenXR runtime | Yes | Yes |
 | Direct3D 11 applications | Yes | Yes |
 | Direct3D 12 applications | Yes | Yes |
 | Vulkan applications | Coming soon | |
